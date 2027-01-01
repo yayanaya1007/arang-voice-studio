@@ -1,18 +1,18 @@
 {
   "manifest": {
     "format": 1,
-    "sequence": 16,
-    "version": "2297115bfa65afb42c859e408b1c57fa129f5375d6bb37333163a3160b84b36c",
-    "sha256": "562e54fe582fd7f165d80dd21c11dc8a5ba187708c3c7650a5e9d4b3dd699ef6",
+    "sequence": 18,
+    "version": "667134a06861661d6dcf8328b83342bb16ddc4dc463258bf3c1e1607eedc4a4b",
+    "sha256": "508f9491a1f81165b65fd4797d26675874496fb13580c58addd8d3300e688fe6",
     "files": {
-      "arang_reference_engine.py": "aee7e59ff99d0327af2a83dc1b8713616e1261b592780957e6471c81e5d67424",
-      "audio_cleanup.py": "1bac2022cd8e8f9f9ff778aa563b0e5994b205fb80b0c7b5984d5241ad3a859f",
-      "main.py": "42059ee08cf15ebf3c1e4f2113c3270a87ba50d86d2508b9895a8e05198268b6",
+      "arang_reference_engine.py": "ad6b9015607ea20068563757bca907b3788efc467d050ddf424ffdf4f1705498",
+      "audio_cleanup.py": "948da9ba6d26a81da0afba3bfbe57f6435c1f1210e1076e114808eddd47c6c49",
+      "main.py": "0aa2907d9676c92ca4d04d6993a7e5143db64858df2cc3146d14fd794332eddb",
       "personal_api.py": "fdf493aa90362427a26bc3f6b6c6f31d188be001b3bfaf5324a12aa43facb15b",
       "profile_voice_engine.py": "2321262693cf645d262f8eaa141f7d1f6cdb3806718472878a2e86d3f94f537b",
       "qwen-model-manifest.json": "3ab36de07e795c20472b89d1c0d575dbfd79893406784537f3e44a774da2422f",
       "requirements.txt": "a722627c2352ceac35bfca7ee2afdd3d612a324b5aa4e6c83c3fda611f52959b",
-      "static/index.html": "15a7e12195e0a8b32bccd27d57889039b60e8671125b940c6cd56cc4fe6562d2",
+      "static/index.html": "48670669e3b84801355453ed65ab67f956253555da355a71834c5bce491696b5",
       "workspaces.py": "40b98d18f2b7849b812594674092d14d43d82e8d389d2c058c424ac79e7eefb1",
       "runtime/qwen_tts/__init__.py": "2f2d51d7c65be2afa47675760dafb57f0f8cf48d4db3f4aa337b3bb4561004b5",
       "runtime/qwen_tts/__main__.py": "4d6bf666d823b75737187b3113c224c38dd3c6caff92bf870eb468df60473a25",
@@ -34,5 +34,5 @@
       "runtime/QWEN-LICENSE.txt": "7137274bab133744763a3906ace2a13844c2b34635136fc6d4454c25bfd76eda"
     }
   },
-  "signature": "R0kzRFsDvRZmCjdBHo9GRpSWsbiSBqSZWEOkiu22MAjyjTZOHCvMD4gMi7I9be+4Y9OaZwu6Tyhb0ahnAsz+Cg=="
+  "signature": "JPflkRzrRsUbudJ6QuzbDA+SzibBc/ysJ2TC/la7E2bwS0DSI7CC3Bm9qfWHrFbk1hjB7BfsXIk4onRWNjA1DQ=="
 }
