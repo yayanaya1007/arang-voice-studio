@@ -1,11 +1,11 @@
 {
   "manifest": {
     "format": 1,
-    "sequence": 18,
-    "version": "667134a06861661d6dcf8328b83342bb16ddc4dc463258bf3c1e1607eedc4a4b",
-    "sha256": "508f9491a1f81165b65fd4797d26675874496fb13580c58addd8d3300e688fe6",
+    "sequence": 19,
+    "version": "11c6425ccbd627527f63bee7badc752f52d05429923af879b3f25586c5e0df42",
+    "sha256": "85a348aa2aa2545c97c0453aee5af1b790338fd96c61cad1f2f727cdba306b8a",
     "files": {
-      "arang_reference_engine.py": "ad6b9015607ea20068563757bca907b3788efc467d050ddf424ffdf4f1705498",
+      "arang_reference_engine.py": "3f570790d0c03d69b0380fe4e732dbaaa126195c458784a693c7e1c523a1e470",
       "audio_cleanup.py": "948da9ba6d26a81da0afba3bfbe57f6435c1f1210e1076e114808eddd47c6c49",
       "main.py": "0aa2907d9676c92ca4d04d6993a7e5143db64858df2cc3146d14fd794332eddb",
       "personal_api.py": "fdf493aa90362427a26bc3f6b6c6f31d188be001b3bfaf5324a12aa43facb15b",
@@ -34,5 +34,5 @@
       "runtime/QWEN-LICENSE.txt": "7137274bab133744763a3906ace2a13844c2b34635136fc6d4454c25bfd76eda"
     }
   },
-  "signature": "JPflkRzrRsUbudJ6QuzbDA+SzibBc/ysJ2TC/la7E2bwS0DSI7CC3Bm9qfWHrFbk1hjB7BfsXIk4onRWNjA1DQ=="
+  "signature": "oLdjgAG5PGfTvWJq4yEttXES/5zNa70Zi3P6ChWF5gRkZPkr1sCsmu8yOclxY84UJGFZL+BOeCH6vMhHq3lBCQ=="
 }
